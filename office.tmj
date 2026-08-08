@@ -717,8 +717,17 @@
          "tilewidth":32
         }, 
         {
+         "columns":10,
          "firstgid":2956,
-         "source":"Neon3.tsx"
+         "image":"tilesets\/Neon3.png",
+         "imageheight":320,
+         "imagewidth":320,
+         "margin":0,
+         "name":"Neon3",
+         "spacing":0,
+         "tilecount":100,
+         "tileheight":32,
+         "tilewidth":32
         }],
  "tilewidth":32,
  "type":"map",
